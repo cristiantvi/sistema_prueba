@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Blank_A4" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="f6450459-0fce-4071-9f50-230840cde458">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="ConexionMySQL"/>
+	<queryString language="SQL">
+		<![CDATA[Select * from usuarios]]>
+	</queryString>
+	<field name="id" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id"/>
+		<property name="com.jaspersoft.studio.field.label" value="id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="usuarios"/>
+	</field>
+	<field name="usuario" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="usuario"/>
+		<property name="com.jaspersoft.studio.field.label" value="usuario"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="usuarios"/>
+	</field>
+	<field name="contraseña" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="contraseña"/>
+		<property name="com.jaspersoft.studio.field.label" value="contraseña"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="usuarios"/>
+	</field>
+	<field name="correo" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="correo"/>
+		<property name="com.jaspersoft.studio.field.label" value="correo"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="usuarios"/>
+	</field>
+	<field name="rol" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="rol"/>
+		<property name="com.jaspersoft.studio.field.label" value="rol"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="usuarios"/>
+	</field>
+	<group name="id">
+		<groupExpression><![CDATA[$F{id}]]></groupExpression>
+	</group>
+	<group name="usuario">
+		<groupExpression><![CDATA[$F{usuario}]]></groupExpression>
+	</group>
+	<group name="contraseña">
+		<groupExpression><![CDATA[$F{contraseña}]]></groupExpression>
+	</group>
+	<group name="correo">
+		<groupExpression><![CDATA[$F{correo}]]></groupExpression>
+	</group>
+	<group name="rol">
+		<groupExpression><![CDATA[$F{rol}]]></groupExpression>
+	</group>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="87" splitType="Stretch">
+			<staticText>
+				<reportElement x="170" y="10" width="310" height="62" uuid="6c4a09b8-5418-450b-8402-f11fde1cb0a5"/>
+				<textElement>
+					<font size="25"/>
+				</textElement>
+				<text><![CDATA[informe usuarios]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="31" splitType="Stretch">
+			<staticText>
+				<reportElement x="17" y="0" width="100" height="30" uuid="64ba53a9-f722-4c85-8b38-d45161436879">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="275b2b98-06f7-43d0-8613-3e5e2a68fa4a"/>
+				</reportElement>
+				<text><![CDATA[id]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="134" y="0" width="100" height="30" uuid="ea2310b7-0448-427d-af56-6122399e5570">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="59d49b89-e7af-4702-b848-b1ab130ed19a"/>
+				</reportElement>
+				<text><![CDATA[usuario]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="249" y="0" width="100" height="30" uuid="a1ed26c0-7278-44aa-813c-fb95c2fcd8ce">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="fdc0ed18-b728-4439-afc7-5cae65b7fd86"/>
+				</reportElement>
+				<text><![CDATA[contraseña]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="341" y="0" width="100" height="30" uuid="76cc5fe6-5bb0-4085-867f-8a8a60e59414">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3343a5bf-e5f4-4942-8432-d7e987e77101"/>
+				</reportElement>
+				<text><![CDATA[correo]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="436" y="0" width="100" height="30" uuid="32f82068-d094-4ee5-afea-925d6643a9f3">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="aa9ae3fd-1b26-439d-9650-8fb5046188ff"/>
+				</reportElement>
+				<text><![CDATA[rol]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="55" splitType="Stretch">
+			<textField>
+				<reportElement x="17" y="23" width="100" height="30" uuid="5a97583d-b9df-47cf-9084-61e8aa9dedc4">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="275b2b98-06f7-43d0-8613-3e5e2a68fa4a"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="110" y="20" width="100" height="30" uuid="9217013e-82ca-4aa6-b2a4-3aff8e9a3adf">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="59d49b89-e7af-4702-b848-b1ab130ed19a"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{usuario}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="210" y="20" width="100" height="30" uuid="e2651102-d9ce-40ef-8796-d490178e68f7">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="fdc0ed18-b728-4439-afc7-5cae65b7fd86"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{contraseña}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="310" y="20" width="100" height="30" uuid="115e8088-e448-49d1-a7a4-03cde94de1b7">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3343a5bf-e5f4-4942-8432-d7e987e77101"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{correo}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="410" y="20" width="100" height="30" uuid="337586a7-4553-4826-948b-7517779c9955">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="aa9ae3fd-1b26-439d-9650-8fb5046188ff"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{rol}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
